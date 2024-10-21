@@ -23,7 +23,7 @@ This is the more useful subcommand -- it allows dumping the contents of patches 
 The output of the command will also include comments indicating what elements were changed/added/removed and by who.
 For example:
 
-```json
+```json5
 {
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
@@ -46,7 +46,7 @@ Specifically, we can gather that the "Better Steel" data pack replaced the ingre
 There are also a few variations of this command.
 Using the previous example, here's what it looks like using `/patched dump file <location> raw`:
 
-```
+```json
 {
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
@@ -67,7 +67,7 @@ Looks pretty plain, right? This is the patched file without comments (which is w
 
 Finally, the command `/patched dump file <location> unpatched` can be used to dump the original file:
 
-```
+```json
 {
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
