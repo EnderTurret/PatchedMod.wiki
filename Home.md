@@ -1,0 +1,1 @@
+Welcome to the Patched documentation! Before reading through this, you might want to look at [the library's documentation](https://github.com/EnderTurret/Patched/blob/main/docs/index.md) as it documents many of the patch types, among other things.
