@@ -1,6 +1,6 @@
 The [library documentation](https://github.com/EnderTurret/Patched/blob/main/docs/patches/patching_guide.md) describes generally how patches are created and I would recommend looking at that first.
 
-### Patch structure
+## Patch structure
 
 As stated in the other document, patches have a name similar to the file they patch, in the same location as the file.
 Minecraft is a little different, so we're going to need to do a little more work.
@@ -32,7 +32,7 @@ data
     └ flint_and_steel.json.patch
 ```
 
-### Ordering
+## Ordering
 
 Another concept that Minecraft introduces is ordering -- that is, resource packs can be ordered so they apply before or after each other.
 For example, Minecraft's resource pack is usually at the bottom, so other resource packs change resources in it.
@@ -65,12 +65,14 @@ It's a slightly better state than data packs, but not by much.
 Generally, the ordering of packs should not matter.
 In practice, it is unlikely that patches will ever clash in a way where ordering affects anything.
 
-### Extensions
+## Patching tags and other 'merged' resources
 
-Patched has a few extensions (which you may have seen in its documentation).
-The document [here](extensions.md) describes the extensions the mod has enabled.
+One can patch tags like any other file, with one major caveat: it only works if the tag is defined in the same pack as the patch.
+Specifically, the patch only applies to the pack's version of the file.
+This is because there could be many versions of the file, so patching *all of them* isn't feasible.
+There's still a lot one can do with this though, such as conditional additions or removals — the latter of which requires some help from the mod loader. (Namely, Neo/Forge both provide a way to remove entries from tags; the other loaders currently do not, so on those a mod implementing this feature will be required.)
 
-### More on `pack.mcmeta`
+## More on `pack.mcmeta`
 
 Let's take a closer look at that `patched` section in the `pack.mcmeta` file. Here it is:
 
@@ -113,7 +115,7 @@ In fact, let's take a look at them.
 
 What's this? We've gained another field!
 
-#### Patch targets
+### Patch targets
 
 The `patch_targets` field allows specifying additional files that patches should apply to.
 Its intended purpose is for patching many files at once, like say if one wanted to remove a specific ore from every biome.
@@ -166,7 +168,7 @@ Altering this logic to fix this minor issue would complicate it significantly, c
 Patches specified in patch targets are relative to a special `patches` folder in the root of the pack.
 This leads nicely into the following section:
 
-### Using `include` patches
+## Using `include` patches
 
 Include patches are a relatively new patch operation (added in `5.1.0+1.20.4` and `3.3.0+1.20.1`):
 
