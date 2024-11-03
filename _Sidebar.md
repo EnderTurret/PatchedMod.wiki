@@ -8,6 +8,7 @@
 
 * [Patch structure](https://github.com/EnderTurret/PatchedMod/wiki/Patching-Guide#patch-structure)
 * [Ordering](https://github.com/EnderTurret/PatchedMod/wiki/Patching-Guide#ordering)
+* [Patching tags and other merged resources](https://github.com/EnderTurret/PatchedMod/wiki/Patching-Guide#patching-tags-and-other-merged-resources)
 * [Patch targets](https://github.com/EnderTurret/PatchedMod/wiki/Patching-Guide#patch-targets)
 * [Using `include` patches](https://github.com/EnderTurret/PatchedMod/wiki/Patching-Guide#using-include-patches)
 
