@@ -26,5 +26,8 @@
 
 ## [API (for modders)](https://github.com/EnderTurret/PatchedMod/wiki/API-Documentation)
 
-* [Custom test registration](https://github.com/EnderTurret/PatchedMod/wiki/API-Documentation#custom-test-registration)
+* [Custom test conditions](https://github.com/EnderTurret/PatchedMod/wiki/API-Documentation#custom-test-conditions)
+	* [Using InterModComms](https://github.com/EnderTurret/PatchedMod/wiki/API-Documentation#using-imc-intermodcomms)
+* [Custom data sources](https://github.com/EnderTurret/PatchedMod/wiki/API-Documentation#custom-data-sources)
+	* [Using InterModComms](https://github.com/EnderTurret/PatchedMod/wiki/API-Documentation#using-imc)
 * [Patch datagen](https://github.com/EnderTurret/PatchedMod/wiki/API-Documentation#patch-datagen)
