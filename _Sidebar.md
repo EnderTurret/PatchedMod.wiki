@@ -28,13 +28,13 @@
 * [`paste`](https://github.com/EnderTurret/PatchedMod/wiki/Paste-Operation)
 * [`include`](https://github.com/EnderTurret/PatchedMod/wiki/Include-Operation)
 
-## Extensions
+## Test Conditions
 
-* [`patched:mod_loaded`](https://github.com/EnderTurret/PatchedMod/wiki/Extensions#patchedmod_loaded)
-* [`patched:registered`](https://github.com/EnderTurret/PatchedMod/wiki/Extensions#patchedregistered)
-* [`patched:item_registered`](https://github.com/EnderTurret/PatchedMod/wiki/Extensions#patcheditem_registered)
-* [`patched:pack_enabled`](https://github.com/EnderTurret/PatchedMod/wiki/Extensions#patchedpack_enabled)
-	* [Detecting feature flags](https://github.com/EnderTurret/PatchedMod/wiki/Extensions#detecting-feature-flags)
+* [`patched:mod_loaded`](https://github.com/EnderTurret/PatchedMod/wiki/Test-Conditions#patchedmod_loaded)
+* [`patched:registered`](https://github.com/EnderTurret/PatchedMod/wiki/Test-Conditions#patchedregistered)
+* [`patched:item_registered`](https://github.com/EnderTurret/PatchedMod/wiki/Test-Conditions#patcheditem_registered)
+* [`patched:pack_enabled`](https://github.com/EnderTurret/PatchedMod/wiki/Test-Conditions#patchedpack_enabled)
+	* [Detecting feature flags](https://github.com/EnderTurret/PatchedMod/wiki/Test-Conditions#detecting-feature-flags)
 
 ## API (for modders)
 
