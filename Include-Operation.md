@@ -36,3 +36,19 @@ Copy-pasting this patch eight some times would work fine, but what if you want t
   "path": "add_ocean_monster_room"
 }
 ```
+
+The file structure of the pack is now this:
+
+```
+FancyMonsterRooms
+├ data
+│ ├ fancymonsterrooms
+│ │ └ <omitted for brevity>
+│ └ minecraft
+│   └ worldgen
+│     └ biome
+│       └ ocean.json.patch et al.
+├ pack.mcmeta
+└ patches
+  └ add_ocean_monster_room.json.patch
+```
