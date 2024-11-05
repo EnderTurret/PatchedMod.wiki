@@ -1,4 +1,4 @@
-## [Installation](https://github.com/EnderTurret/PatchedMod/wiki/Installation)
+## Installation
 
 * [For users and data/resource pack developers](https://github.com/EnderTurret/PatchedMod/wiki/Installation#for-users-and-dataresource-pack-developers)
 * [For modders](https://github.com/EnderTurret/PatchedMod/wiki/Installation#for-modders)
@@ -28,7 +28,7 @@
 * [`paste`](https://github.com/EnderTurret/PatchedMod/wiki/Paste-Operation)
 * [`include`](https://github.com/EnderTurret/PatchedMod/wiki/Include-Operation)
 
-## [Extensions](https://github.com/EnderTurret/PatchedMod/wiki/Extensions)
+## Extensions
 
 * [`patched:mod_loaded`](https://github.com/EnderTurret/PatchedMod/wiki/Extensions#patchedmod_loaded)
 * [`patched:registered`](https://github.com/EnderTurret/PatchedMod/wiki/Extensions#patchedregistered)
@@ -36,7 +36,7 @@
 * [`patched:pack_enabled`](https://github.com/EnderTurret/PatchedMod/wiki/Extensions#patchedpack_enabled)
 	* [Detecting feature flags](https://github.com/EnderTurret/PatchedMod/wiki/Extensions#detecting-feature-flags)
 
-## [API (for modders)](https://github.com/EnderTurret/PatchedMod/wiki/API-Documentation)
+## API (for modders)
 
 * [Custom test conditions](https://github.com/EnderTurret/PatchedMod/wiki/API-Documentation#custom-test-conditions)
 	* [Using InterModComms](https://github.com/EnderTurret/PatchedMod/wiki/API-Documentation#using-imc-intermodcomms)
