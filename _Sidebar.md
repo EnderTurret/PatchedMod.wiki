@@ -4,13 +4,29 @@
 * [For modders](https://github.com/EnderTurret/PatchedMod/wiki/Installation#for-modders)
 	* [Patched metadata in the mod metadata](https://github.com/EnderTurret/PatchedMod/wiki/Installation#patched-metadata-in-the-mod-metadata)
 
+## Commands
+
+* [The `list` subcommand](https://github.com/EnderTurret/PatchedMod/wiki/Commands#the-list-subcommand)
+* [The `dump` subcommand](https://github.com/EnderTurret/PatchedMod/wiki/Commands#the-dump-subcommand)
+
 ## [Creating patches](https://github.com/EnderTurret/PatchedMod/wiki/Patching-Guide)
 
 * [Patch structure](https://github.com/EnderTurret/PatchedMod/wiki/Patching-Guide#patch-structure)
 * [Ordering](https://github.com/EnderTurret/PatchedMod/wiki/Patching-Guide#ordering)
 * [Patching tags and other merged resources](https://github.com/EnderTurret/PatchedMod/wiki/Patching-Guide#patching-tags-and-other-merged-resources)
 * [Patch targets](https://github.com/EnderTurret/PatchedMod/wiki/Patching-Guide#patch-targets)
-* [Using `include` patches](https://github.com/EnderTurret/PatchedMod/wiki/Patching-Guide#using-include-patches)
+
+## Patch types (operations)
+
+* [`add`](https://github.com/EnderTurret/PatchedMod/wiki/Add-Operation)
+* [`replace`](https://github.com/EnderTurret/PatchedMod/wiki/Replace-Operation)
+* [`remove`](https://github.com/EnderTurret/PatchedMod/wiki/Remove-Operation)
+* [`move`](https://github.com/EnderTurret/PatchedMod/wiki/Move-Operation)
+* [`copy`](https://github.com/EnderTurret/PatchedMod/wiki/Copy-Operation)
+* [`find`](https://github.com/EnderTurret/PatchedMod/wiki/Find-Operation)
+* [`test`](https://github.com/EnderTurret/PatchedMod/wiki/Test-Operation)
+* [`paste`](https://github.com/EnderTurret/PatchedMod/wiki/Paste-Operation)
+* [`include`](https://github.com/EnderTurret/PatchedMod/wiki/Include-Operation)
 
 ## [Extensions](https://github.com/EnderTurret/PatchedMod/wiki/Extensions)
 
@@ -19,11 +35,6 @@
 * [`patched:item_registered`](https://github.com/EnderTurret/PatchedMod/wiki/Extensions#patcheditem_registered)
 * [`patched:pack_enabled`](https://github.com/EnderTurret/PatchedMod/wiki/Extensions#patchedpack_enabled)
 	* [Detecting feature flags](https://github.com/EnderTurret/PatchedMod/wiki/Extensions#detecting-feature-flags)
-
-## [Commands](https://github.com/EnderTurret/PatchedMod/wiki/Commands)
-
-* [The `list` subcommand](https://github.com/EnderTurret/PatchedMod/wiki/Commands#the-list-subcommand)
-* [The `dump` subcommand](https://github.com/EnderTurret/PatchedMod/wiki/Commands#the-dump-subcommand)
 
 ## [API (for modders)](https://github.com/EnderTurret/PatchedMod/wiki/API-Documentation)
 
