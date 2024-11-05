@@ -1,4 +1,4 @@
-The `include` patch type allows applying another patch from a different one.
+The `include` patch type allows applying another patch from a different one. They were added in versions `5.1.0+1.20.4` and `3.3.0+1.20.1` of Patched.
 
 An `include` patch looks like this:
 
