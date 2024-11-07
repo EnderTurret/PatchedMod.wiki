@@ -9,15 +9,9 @@
 * [The `list` subcommand](https://github.com/EnderTurret/PatchedMod/wiki/Commands#the-list-subcommand)
 * [The `dump` subcommand](https://github.com/EnderTurret/PatchedMod/wiki/Commands#the-dump-subcommand)
 
-## [Creating patches](https://github.com/EnderTurret/PatchedMod/wiki/Patching-Guide)
-
-* [Patch structure](https://github.com/EnderTurret/PatchedMod/wiki/Patching-Guide#patch-structure)
-* [Ordering](https://github.com/EnderTurret/PatchedMod/wiki/Patching-Guide#ordering)
-* [Patching tags and other merged resources](https://github.com/EnderTurret/PatchedMod/wiki/Patching-Guide#patching-tags-and-other-merged-resources)
-* [Patch targets](https://github.com/EnderTurret/PatchedMod/wiki/Patching-Guide#patch-targets)
-
 ## Concepts
 
+* [Introduction to Patching](https://github.com/EnderTurret/PatchedMod/wiki/Patching-Guide)
 * [JSON Paths](https://github.com/EnderTurret/PatchedMod/wiki/JSON-Paths)
 * [Patching Merged Resources (like tags)](https://github.com/EnderTurret/PatchedMod/wiki/Patching-Merged-Resources)
 * [Self-Patching](https://github.com/EnderTurret/PatchedMod/wiki/Self%E2%80%90Patching)
