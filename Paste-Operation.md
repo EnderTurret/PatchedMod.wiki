@@ -1,4 +1,4 @@
-Not to be confused with [`copy`](https://github.com/EnderTurret/PatchedMod/wiki/Copy-Operation), the `paste` patch type allows placing code-defined elements in a json file. It's mainly intended for mods to use.
+Not to be confused with [`copy`](https://github.com/EnderTurret/PatchedMod/wiki/Copy-Operation), the `paste` patch type allows placing code-defined elements in a json file. It's mainly intended for mods to use. It was added in version `7.3.0+1.21.1` and `3.4.0+1.20.1`.
 
 A `paste` patch looks like this:
 
