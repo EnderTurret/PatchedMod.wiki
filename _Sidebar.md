@@ -16,6 +16,13 @@
 * [Patching tags and other merged resources](https://github.com/EnderTurret/PatchedMod/wiki/Patching-Guide#patching-tags-and-other-merged-resources)
 * [Patch targets](https://github.com/EnderTurret/PatchedMod/wiki/Patching-Guide#patch-targets)
 
+## Concepts
+
+* [JSON Paths](https://github.com/EnderTurret/PatchedMod/wiki/JSON-Paths)
+* [Patching Merged Resources (like tags)](https://github.com/EnderTurret/PatchedMod/wiki/Patching-Merged-Resources)
+* [Self-Patching](https://github.com/EnderTurret/PatchedMod/wiki/Self%E2%80%90Patching)
+* [Dynamic Patching](https://github.com/EnderTurret/PatchedMod/wiki/Dynamic-Patching)
+
 ## Patch types (operations)
 
 * [`add`](https://github.com/EnderTurret/PatchedMod/wiki/Add-Operation)
