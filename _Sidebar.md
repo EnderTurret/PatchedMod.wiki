@@ -11,7 +11,7 @@
 
 ## Concepts
 
-* [Introduction to Patching](https://github.com/EnderTurret/PatchedMod/wiki/Patching-Guide)
+* [Introduction to Patching](https://github.com/EnderTurret/PatchedMod/wiki/Introduction-to-Patching)
 * [JSON Paths](https://github.com/EnderTurret/PatchedMod/wiki/JSON-Paths)
 * [Patching Merged Resources (like tags)](https://github.com/EnderTurret/PatchedMod/wiki/Patching-Merged-Resources)
 * [Self-Patching](https://github.com/EnderTurret/PatchedMod/wiki/Self%E2%80%90Patching)
