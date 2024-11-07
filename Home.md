@@ -1,1 +1,3 @@
-Welcome to the Patched documentation! Before reading through this, you might want to look at [the library's documentation](https://github.com/EnderTurret/Patched/blob/main/docs/index.md) as it documents many of the patch types, among other things.
+Welcome to the Patched documentation!
+
+If you're new to Patched, you'll want to look at [the installation page](https://github.com/EnderTurret/PatchedMod/wiki/Installation) followed by the [introduction to patching](https://github.com/EnderTurret/PatchedMod/wiki/Introduction-to-Patching). Then, feel free to peruse the other pages listed in the sidebar.
