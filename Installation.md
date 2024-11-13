@@ -21,22 +21,28 @@ maven {
 
 Next, you can add Patched as a dependency:
 
-#### On Forge (≤1.20.1)
-
-```gradle
-implementation fg.deobf('maven.modrinth:patched:forge-<latest version here>+<minecraft version>')
-```
+> [!NOTE]
+> Older versions of Patched that do not include the platform in the version number require you to substitute the version number for the version ID (something like 'EddDSwpM') instead.
 
 #### On NeoForge (>1.20.1)
 
 ```gradle
-implementation 'maven.modrinth:patched:neoforge-<latest version here>+<minecraft version>'
+implementation 'maven.modrinth:patched:<version>+<minecraft version>-neoforge'
+// E.g., implementation 'maven.modrinth:patched:7.3.1+1.21.1-neoforge'
+```
+
+#### On Forge (≤1.20.1)
+
+```gradle
+implementation fg.deobf('maven.modrinth:patched:<version>+<minecraft version>-forge')
+// E.g., implementation 'maven.modrinth:patched:3.4.1+1.20.1-forge'
 ```
 
 #### On Fabric / Quilt
 
 ```gradle
-modImplementation 'maven.modrinth:patched:<platform>-<latest version here>+<minecraft version>'
+modImplementation 'maven.modrinth:patched:<version>+<minecraft version>-<platform>'
+// E.g., implementation 'maven.modrinth:patched:7.3.1+1.21.1-fabric'
 ```
 
 ### Patched metadata in the mod metadata
