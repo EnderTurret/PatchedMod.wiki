@@ -12,12 +12,14 @@ Dynamic patching can be enabled by adding this section to the `patched` block:
         "pack_type": "server_data", // may be either server_data or client_resources; important for mods where the same metadata represents both packs — in other words, this avoids performing expensive matching on the wrong side
         "patch": "name_of_patch", // name of the patch to apply, points to "patches/<patch>.json.patch"
         "targets": [
-          "namespace": [ "minecraft" ], // the namespaces to search, may be regular expressions using the construction below
-          "path": [ // the paths to search, may be literal strings or regular expression patterns like below
-            {
-              "pattern": "worldgen/biome/.*\\.json"
-            }
-          ]
+          {
+            "namespace": [ "minecraft" ], // the namespaces to search, may be regular expressions using the construction below
+            "path": [ // the paths to search, may be literal strings or regular expression patterns like below
+              {
+                "pattern": "worldgen/biome/.*\\.json"
+              }
+            ]
+          }
         ]
       }
     ]
