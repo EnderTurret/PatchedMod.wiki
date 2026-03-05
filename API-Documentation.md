@@ -13,8 +13,31 @@ For those on older versions of Patched, you register test conditions using the `
 
 ### Using IMC (InterModComms)
 
-On (Neo)Forge one can alternatively use IMC to register test conditions.
-Simply send a message with `registerTestCondition` as the method and a `Pair<ResourceLocation, Predicate<JsonElement>>` as the parameter. (That's a commons `Pair` by the way.)
+On (Neo)Forge, one can alternatively use IMC to register test conditions.
+
+Simply send a message with `registerTestCondition` as the method and a `Pair<ResourceLocation, Predicate<JsonElement>>` as the parameter, like so. (That's a commons `Pair` by the way.)
+
+```java
+private void enqueueIMC(InterModEnqueueEvent event) {
+	InterModComms.sendTo("patched", "registerTestCondition", () -> /* your Pair<ResourceLocation, Predicate<JsonElement>> here */);
+}
+```
+
+On Patched `9.0.0` and up, the `Predicate` may optionally be switched out for `BiPredicate` in case both the `target` and `value` parameters are required.
+
+### Using ObjectShare
+
+On Fabric (in Patched versions `9.0.0` and up), one can alternatively use `ObjectShare` to register test conditions.
+This can be achieved like so:
+```java
+public void onInitialize() {
+	FabricLoader.getInstance().getObjectShare().whenAvailable("patched:registerTestCondition", (key, consumer) -> {
+		((Consumer<Pair<Identifier, Predicate<JsonElement>>>) consumer).accept(/* your Pair<Identifier, Predicate<JsonElement>> here */);
+	});
+}
+```
+
+The `Predicate` may optionally be switched out for `BiPredicate` in case both the `target` and `value` parameters are required.
 
 ## Custom data sources
 
@@ -31,7 +54,26 @@ To register a data source, use `Patched.registerDataSource(ResourceLocation, Sin
 ### Using IMC
 
 Like with test conditions, on (Neo)Forge one can also use IMC to register data sources.
-To do this, send a message with `registerDataSource` as the method and a `Pair<ResourceLocation, BinaryOperator<JsonElement>>` as the parameter. (Again, that's a commons `Pair`.)
+
+To do this, send a message with `registerDataSource` as the method and a `Pair<ResourceLocation, BinaryOperator<JsonElement>>` as the parameter, like so. (Again, that's a commons `Pair`.)
+
+```java
+private void enqueueIMC(InterModEnqueueEvent event) {
+	InterModComms.sendTo("patched", "registerDataSource", () -> /* your Pair<ResourceLocation, BinaryOperator<JsonElement>> here */);
+}
+```
+
+### Using ObjectShare
+
+On Fabric (in Patched versions `9.0.0` and up), one can alternatively use `ObjectShare` to register data sources.
+This can be achieved like so:
+```java
+public void onInitialize() {
+	FabricLoader.getInstance().getObjectShare().whenAvailable("patched:registerDataSource", (key, consumer) -> {
+		((Consumer<Pair<Identifier, BinaryOperator<Identifier>>>) consumer).accept(/* ... */);
+	});
+}
+```
 
 ## Patch datagen
 
