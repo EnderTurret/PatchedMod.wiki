@@ -29,3 +29,111 @@ Since `/` has a special meaning (delimiting path components), there is a way to 
 | --------------- | ------- |
 | `~0`            | `~`     |
 | `~1`            | `/`     |
+
+## Absolute paths
+
+Absolute paths were added in version `9.0.0` and allow one to traverse starting from root document. An absolute path can be formed by prefixing any path with a caret (`^`), for example, `^/a/b/1`.
+
+The purpose of these paths is to make touching the rest of the document possible from inside a [`find` patch](https://github.com/EnderTurret/PatchedMod/wiki/Find-Operation). For example, suppose you want to copy all of the numbers in the following document into `number_list`:
+
+```json
+{
+  "numbers": {
+    "minecraft:stick": 16,
+    "minecraft:dirt": 1,
+    "minecraft:iron_block": 9
+  },
+  "number_list": []
+}
+```
+
+One might write the following `find` patch:
+
+```
+{
+  "op": "find",
+  "path": "/numbers",
+  "multi": true
+  "then": {
+    "op": "copy",
+    "path": "^/number_list/-",
+    "from": ""
+  }
+}
+```
+
+This would then result in:
+
+```json
+{
+  "numbers": {
+    "minecraft:stick": 16,
+    "minecraft:dirt": 1,
+    "minecraft:iron_block": 9
+  },
+  "number_list": [
+    16, // copied from /numbers/minecraft:stick by file/PackName
+    1, // copied from /numbers/minecraft:dirt by file/PackName
+    9 // copied from /numbers/minecraft:iron_block by file/PackName
+  ]
+}
+```
+
+### Placeholders
+
+Placeholders are a new sort of path element that allow one to reuse the name/index of the current element being examined in a `find` patch. A placeholder path element is defined with the syntax `{name}`, such as in `^/object/{key}/type`.
+
+For example, suppose you have a document like the following, and want to change one of the `amounts` based on the corresponding name in `items`:
+
+```
+{
+  "items": [
+    "wool",
+    "rotten_flesh",
+    "diamond"
+  ],
+  "amounts": [
+    4,
+    21,
+    3
+  ]
+}
+```
+
+One might write a `find` patch such as this:
+
+```json
+{
+  "op": "find",
+  "path": "/items",
+  "placeholder": "index",
+  "test": {
+    "path": "",
+    "value": "rotten_flesh"
+  },
+  "then": [
+    {
+      "op": "replace",
+      "path": "^/amounts/{index}",
+      "value": 1
+    }
+  ]
+}
+```
+
+This patch would result in the following change:
+
+```json
+{
+  "items": [
+    "wool",
+    "rotten_flesh",
+    "diamond"
+  ],
+  "amounts": [
+    4,
+    1, // replaced by file/PackName
+    3
+  ]
+}
+```
