@@ -8,6 +8,7 @@
 
 * [The `list` subcommand](https://github.com/EnderTurret/PatchedMod/wiki/Commands#the-list-subcommand)
 * [The `dump` subcommand](https://github.com/EnderTurret/PatchedMod/wiki/Commands#the-dump-subcommand)
+* [The `trace` subcommand](https://github.com/EnderTurret/PatchedMod/wiki/Commands#the-trace-subcommand)
 
 ## Concepts
 
