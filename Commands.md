@@ -83,3 +83,28 @@ Finally, the command `/patched dump file <location> unpatched` can be used to du
   }
 }
 ```
+
+### The `trace` subcommand
+
+The trace subcommand allows *tracing* the resolution of a given file — what packs are providing the file, what packs are patching the file, and which packs' modifications are being overriden. It is available in versions `9.0.0` onwards.
+
+For example, `/patched trace minecraft:recipe/bucket.json` on NeoForge may produce the following output:
+
+```
+minecraft:recipe/bucket.json
+└ file from mod/NeoForge applies
+# file from vanilla is overriden
+```
+
+Alternatively, `/patchedc trace minecraft:models/block/amethyst_block.json` could produce the following output (with some various resource packs installed):
+
+```
+minecraft:models/block/amethyst_block.json
+├ patch from file/MultiPatch Test applies
+└ file from file/Tests 3 applies
+# patch from file/Tests 1 is overriden
+# patch from file/Tests 2.zip is overriden
+# file from vanilla is overriden
+```
+
+The order that packs are listed in matches the order they'd be listed in the resource pack screen, with the least prioritized packs towards the bottom and most prioritized packs towards the top. This order is reversed compared to the `/datapack list` output, which lists least prioritized packs towards the beginning and most prioritized packs towards the end.
