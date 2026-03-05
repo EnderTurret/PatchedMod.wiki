@@ -36,7 +36,7 @@ Absolute paths were added in version `9.0.0` and allow one to traverse starting 
 
 The purpose of these paths is to make touching the rest of the document possible from inside a [`find` patch](https://github.com/EnderTurret/PatchedMod/wiki/Find-Operation). For example, suppose you want to copy all of the numbers in the following document into `number_list`:
 
-```json
+```json5
 {
   "numbers": {
     "minecraft:stick": 16,
@@ -49,7 +49,7 @@ The purpose of these paths is to make touching the rest of the document possible
 
 One might write the following `find` patch:
 
-```
+```json5
 {
   "op": "find",
   "path": "/numbers",
@@ -64,7 +64,7 @@ One might write the following `find` patch:
 
 This would then result in:
 
-```json
+```json5
 {
   "numbers": {
     "minecraft:stick": 16,
@@ -85,7 +85,7 @@ Placeholders are a new sort of path element that allow one to reuse the name/ind
 
 For example, suppose you have a document like the following, and want to change one of the `amounts` based on the corresponding name in `items`:
 
-```
+```json5
 {
   "items": [
     "wool",
@@ -102,7 +102,7 @@ For example, suppose you have a document like the following, and want to change 
 
 One might write a `find` patch such as this:
 
-```json
+```json5
 {
   "op": "find",
   "path": "/items",
@@ -123,7 +123,7 @@ One might write a `find` patch such as this:
 
 This patch would result in the following change:
 
-```json
+```json5
 {
   "items": [
     "wool",
