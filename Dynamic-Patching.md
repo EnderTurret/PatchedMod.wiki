@@ -27,17 +27,14 @@ Dynamic patching can be enabled by adding this section to the `patched` block:
 }
 ```
 
-> [!IMPORTANT]
-> For a pack's dynamic patches to apply to a given namespace it must also have at least one file in that namespace.
-> For example, for a dynamic patch to apply to the `minecraft` namespace the pack must also have a file in the `minecraft` namespace.
-> It is suggested to just put an empty `_dummy.json` file in the root of the namespace (so it resolves as say, `minecraft:_dummy`).
-> It is not important what the file is called, as long as it does not clash with any existing or future files. Thus, the unusual name suggestion.
+> [!NOTE]
+> On versions prior to `9.0.0`, for a pack's dynamic patches to apply to a given namespace it must also have at least one file in that namespace.
+> <details>
 >
-> The reason this is necessary is because Minecraft internally organizes packs by namespace, so that looking up a resource in a given namespace doesn't query packs that do not have files in that namespace.
-> Patched relies on this information when applying patches, since packs that do not contain the namespace will not have regular patches for anything in that namespace.
-> This assumption breaks with dynamic patching since it does not require you to have a patch in a specific namespace, leading to Patched being unable to apply the patch (since the pack is simply not in the list for that namespace).
+> For example, for a dynamic patch to apply to the `minecraft` namespace the pack must also have a file in the `minecraft` namespace. It is suggested to just put an empty `_dummy.json` file in the root of the namespace (so it resolves as say, `minecraft:_dummy`). It is not important what the file is called, as long as it does not clash with any existing or future files. Thus, the unusual name suggestion.
 >
-> This shortcoming may be addressed in the future since it also makes pattern-based namespaces useless.
+> The reason this is necessary is because Minecraft internally organizes packs by namespace, so that looking up a resource in a given namespace doesn't query packs that do not have files in that namespace. Patched relies on this information when applying patches, since packs that do not contain the namespace will not have regular patches for anything in that namespace. This assumption breaks with dynamic patching since it does not require you to have a patch in a specific namespace, leading to Patched being unable to apply the patch (since the pack is simply not in the list for that namespace).
+> </details>
 
 > [!CAUTION]
 > While it may be tempting to elide the `pack_type` field of a dynamic patch, it is important to set it so that packs-packaged-as-mods do not break. (For example, Modrinth can automatically package a data pack as a loader-agnostic mod.)
