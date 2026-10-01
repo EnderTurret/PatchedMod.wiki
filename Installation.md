@@ -4,6 +4,18 @@ The mod can be obtained on either [Modrinth](https://modrinth.com/mod/patched) o
 Just drop it in the `mods` folder and things should just work.
 On Fabric and Quilt you will also need the corresponding API installed, although on newer versions Patched can run without them in a sort of degraded functionality mode.
 
+## For modpack developers
+
+See [the for users section](#for-users-and-dataresource-pack-developers).
+
+There are many options for loading modpack-specific data packs and resource packs:
+* Data packs and resource packs can be packaged as mods on basically any mod loader (see your mod loader's documentation for how — usually it's just a mod with no entrypoints, although on MCForge it requires the `lowcodefml` loader)
+* Data packs and resource packs can be loaded using a "global data packs" mod: (in no particular order) [Open Loader](https://modrinth.com/mod/open-loader), [Paxi](https://modrinth.com/mod/paxi), [Global Packs](https://modrinth.com/mod/globalpacks), [Moonlight](https://modrinth.com/mod/moonlight) (data packs only), etc.
+* Data packs and resource packs can be loaded using [KubeJS](https://modrinth.com/mod/kubejs), but only zip packs are supported; folder packs will not work
+* Resource packs can be force-enabled and hidden using [Resource Pack Overrides](https://modrinth.com/mod/resource-pack-overrides) (and possibly other mods I'm not aware of)
+
+If you have version control set up for your modpack, the best option will likely be a global data/resource packs mod with folder data packs, since zip packs don't usually play nicely with git (and other forms of version control).
+
 ## For modders
 
 For modders, Patched can be added to your dev environment using Modrinth's maven.
@@ -28,21 +40,21 @@ Next, you can add Patched as a dependency:
 
 ```gradle
 implementation 'maven.modrinth:patched:<version>+<minecraft version>-neoforge'
-// E.g., implementation 'maven.modrinth:patched:7.3.1+1.21.1-neoforge'
+// E.g., implementation 'maven.modrinth:patched:9.0.0+1.21.1-neoforge'
 ```
 
 #### On Forge (≤1.20.1)
 
 ```gradle
 implementation fg.deobf('maven.modrinth:patched:<version>+<minecraft version>-forge')
-// E.g., implementation 'maven.modrinth:patched:3.4.1+1.20.1-forge'
+// E.g., implementation 'maven.modrinth:patched:9.0.0+1.20.1-forge'
 ```
 
 #### On Fabric / Quilt
 
 ```gradle
 modImplementation 'maven.modrinth:patched:<version>+<minecraft version>-<platform>'
-// E.g., implementation 'maven.modrinth:patched:7.3.1+1.21.1-fabric'
+// E.g., modImplementation 'maven.modrinth:patched:9.0.0+1.21.1-fabric'
 ```
 
 ### Patched metadata in the mod metadata
