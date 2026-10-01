@@ -1,6 +1,7 @@
 ## Installation
 
 * [For users and data/resource pack developers](https://github.com/EnderTurret/PatchedMod/wiki/Installation#for-users-and-dataresource-pack-developers)
+* [For modpack developers](https://github.com/EnderTurret/PatchedMod/wiki/Installation#for-modpack-developers)
 * [For modders](https://github.com/EnderTurret/PatchedMod/wiki/Installation#for-modders)
 	* [Patched metadata in the mod metadata](https://github.com/EnderTurret/PatchedMod/wiki/Installation#patched-metadata-in-the-mod-metadata)
 
