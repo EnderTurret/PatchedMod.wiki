@@ -22,7 +22,7 @@ For example, suppose you're adding sticks for each wood type, and want to make i
   "multi": true,
   "test": [
     {
-      "path": "/item"
+      "path": "/item",
       "value": "minecraft:stick"
     }
   ],
