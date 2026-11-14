@@ -44,7 +44,7 @@ Currently this patch will work with *one* file, and while we could duplicate it 
 // pack.mcmeta
 {
   "patched": {
-    "format_version": <current format version>,
+    "format_version": 1, // or whatever the current format version is
     "patch_targets": [
       { // defines a patch target, or so-called dynamic patch
         "pack_type": "server_data", // this applies to server-side data, important as data packs can be packaged as mods
